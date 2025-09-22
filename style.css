@@ -1,0 +1,108 @@
+body {
+    background: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+
+.box1 {
+margin:0;
+padding: 30px;
+text-align: center;
+background: #f4f4f4;
+font-family: sans-serif;
+}
+
+img {
+    width: 300px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    border-radius: 10px;
+    border: 5px solid #ccc;
+}
+.btn {
+    background: #333;
+    border-radius: 10px;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: border 0.3s ease;
+    margin-top: 20px;
+    border: 10px solid #4bca;
+    
+}
+
+.sinBorde {
+    border: none;
+    background-color: #f0f0ec;
+}
+
+.box2{
+    margin: 15px 0;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: nowrap;
+    text-align: center;
+    background: #f4f4f4;
+    font-family: sans-serif;
+    
+}
+
+h2{
+    text-align: center;
+    font-family: sans-serif;
+}
+
+.box2_1{
+    margin:0;
+    padding: 10px;
+    display: inline-block;
+    text-align: center;
+    background: #f4f4f4;
+    border-radius: 10px;
+    border: 10px solid transparent;
+}
+
+.input1{
+    border-radius: 10px;
+    padding: 12px;
+    font-size: 16px;
+    border: 5px solid #ccc;
+    margin-top: 20px;
+}
+
+.btn2, .btn3 {
+    margin:0;
+    font-size: 16px;
+    cursor: pointer;
+    padding: 10px;
+    border:10px solid #0003;
+    border-radius: 10px;
+    
+}
+
+.box3{
+    margin: 50px 50px;
+    padding: 15px;
+    text-align: center;
+    background: #f4f4f4;
+    font-family: sans-serif;
+    border: 10px solid #333;
+    border-radius: 10px;
+}
+.box3_1{
+    margin:0;
+    padding: 30px;;
+    display: inline-block;
+    text-align: center;
+}
+
+.input2{
+    border-radius: 10px;
+    padding: 12px;
+    font-size: 16px;
+    border: 5px solid #ccc;
+    margin-top: 20px;
+}
